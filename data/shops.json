@@ -1,0 +1,5 @@
+[
+  { "id": 0, "name": "Магазин «Продукты 24»", "type": "shop", "x": 64.0, "z": 96.0, "radius": 5.0, "loot": 420, "lootTime": 15.0, "alarmAt": 3.0 },
+  { "id": 1, "name": "Ломбард «Золотая жила»", "type": "pawnshop", "x": -128.0, "z": 160.0, "radius": 5.0, "loot": 900, "lootTime": 22.0, "alarmAt": 4.0 },
+  { "id": 2, "name": "Заправка «Ветер»", "type": "gas", "x": 192.0, "z": -64.0, "radius": 5.0, "loot": 300, "lootTime": 12.0, "alarmAt": 2.5 }
+]
