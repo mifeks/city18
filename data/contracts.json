@@ -1,0 +1,6 @@
+[
+  { "id": 0, "chapter": 1, "title": "Первое дело", "shopId": 0, "reward": 500, "bonusNoKills": 150, "description": "Взять кассу в магазине «Продукты 24» и уйти от полиции." },
+  { "id": 1, "chapter": 1, "title": "Золотая жила", "shopId": 1, "reward": 1100, "bonusNoKills": 300, "description": "Ломбард «Золотая жила»: касса и витрина, сигнализация срабатывает быстро." },
+  { "id": 2, "chapter": 1, "title": "Заправка", "shopId": 2, "reward": 350, "bonusNoKills": 100, "description": "Касса заправки «Ветер»: быстро зайти и выйти." },
+  { "id": 3, "chapter": 2, "title": "Второй заход", "shopId": 0, "reward": 600, "bonusNoKills": 150, "description": "Магазин всё ещё не закрыт — бери больше, пока полиция не усилилась." }
+]
